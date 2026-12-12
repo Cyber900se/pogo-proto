@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://b8cae6ey4nv1s"]
 
 [ext_resource type="Script" uid="uid://iiwxye28r336" path="res://assets/scenes/levels/path_follow_2d.gd" id="1"]
-[ext_resource type="Texture2D" uid="uid://bdgm3qovfv22" path="res://assets/art/Tiles/Tileset.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://ujqnq0fbslmt" path="res://assets/art/Tiles/Tileset.png" id="2"]
 
 [sub_resource type="Curve2D" id="Curve2D_u4b5a"]
 _data = {

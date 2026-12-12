@@ -19,7 +19,7 @@ var limit_top_target: float = - MAX_LIMIT
 var limit_bottom_target: float = MAX_LIMIT
 
 func _ready():
-	var camera_bounds = get_viewport_rect()
+	var camera_bounds: Rect2 = get_viewport_rect()
 	camera_bounds_x_min = camera_bounds.position.x
 	camera_bounds_y_min = camera_bounds.position.y
 	camera_bounds_x_max = camera_bounds.end.x
